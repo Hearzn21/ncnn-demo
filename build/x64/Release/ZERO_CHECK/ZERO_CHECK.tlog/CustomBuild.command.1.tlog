@@ -1,0 +1,10 @@
+^D:\CV\NCNN-DEMO\BUILD\CMAKEFILES\9E800A0DCFF66379C1B98DE7AA6940F4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/cv/ncnn-demo -BD:/cv/ncnn-demo/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/cv/ncnn-demo/build/ncnn_demo.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

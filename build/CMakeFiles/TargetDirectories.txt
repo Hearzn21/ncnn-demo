@@ -1,0 +1,3 @@
+D:/cv/ncnn-demo/build/CMakeFiles/ncnn_demo.dir
+D:/cv/ncnn-demo/build/CMakeFiles/ALL_BUILD.dir
+D:/cv/ncnn-demo/build/CMakeFiles/ZERO_CHECK.dir
